@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 UE4SS-Android contributors
+
+#ifndef UE4SS_ANDROID_RELEASE_H
+#define UE4SS_ANDROID_RELEASE_H
+
+#define UE4SS_ANDROID_ENGINE_FAMILY "UE4.26"
+#define UE4SS_ANDROID_RELEASE_ABI "arm64-v8a"
+#define UE4SS_ANDROID_RELEASE_RULE_SET "UE4.26-A64-v1.0-stable"
+#define UE4SS_ANDROID_RELEASE_ABI_PROFILE "ABI-UE4.26.1-ARM64-SHIPPING-v1"
+
+#endif

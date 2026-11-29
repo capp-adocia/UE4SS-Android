@@ -1,0 +1,3 @@
+Mod=ModSystemCheck
+Mod=HealthCheck
+UnloadAfterTicks=3

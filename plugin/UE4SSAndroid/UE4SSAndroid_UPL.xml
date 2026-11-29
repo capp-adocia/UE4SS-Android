@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <gameActivityClassAdditions>
+        <setBoolIsEqual result="shipping" arg1="$S(Configuration)" arg2="Shipping" />
+        <if condition="shipping">
+            <true>
+                <insert>
+    static { Logger.SuppressLogs(); }
+                </insert>
+            </true>
+        </if>
+    </gameActivityClassAdditions>
+    <resourceCopies>
+        <isArch arch="arm64-v8a">
+            <copyFile src="$S(AbsPluginDir)/ThirdParty/Runtime/lib/arm64-v8a/libue4ss_android.so"
+                      dst="$S(BuildDir)/libs/arm64-v8a/libue4ss_android.so" />
+        </isArch>
+    </resourceCopies>
+</root>

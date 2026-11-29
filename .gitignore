@@ -1,0 +1,69 @@
+# Build output
+/build/
+/cmake-build-*/
+/out/
+
+# Local-only validation resources
+/game_samples/
+/deps_resource/
+/docs/
+/release/
+/tmp/
+/local/
+
+# 只保留直接参与编译的 LuaRaw，其余第三方内容默认过滤。
+/third_party/*
+!/third_party/LuaRaw/
+!/third_party/LuaRaw/**
+
+# Generated binaries and archives
+*.apk
+*.apks
+*.xapk
+*.so
+*.a
+*.o
+*.obj
+*.elf
+*.bin
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tar.xz
+*.gz
+
+# Test and runtime logs
+*.log
+*.trace
+core
+core.*
+
+# CMake and compiler output
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# Android and IDE caches
+.gradle/
+.idea/
+.cxx/
+.externalNativeBuild/
+.vscode/
+.vs/
+*.iml
+
+# User-local files
+*.keystore
+*.jks
+.env
+.DS_Store
+Thumbs.db
+*.swp
+*~

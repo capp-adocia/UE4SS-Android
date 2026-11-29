@@ -1,0 +1,6 @@
+id=ue4ss_zygisk
+name=UE4SS-Android
+version=0.1.0
+versionCode=1
+author=you
+description=UE4SS-Android runtime for Unreal Engine 4.26 with Zygisk on ARM64

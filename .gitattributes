@@ -1,0 +1,25 @@
+* text=auto
+
+*.c text eol=crlf
+*.h text eol=crlf
+*.cpp text eol=crlf
+*.hpp text eol=crlf
+*.cmake text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.prop text eol=lf
+CMakeLists.txt text eol=lf
+
+# 第三方源码和补丁保留原始字节，避免改变上游内容或补丁语义。
+third_party/LuaRaw/** -text whitespace=-trailing-space,-space-before-tab,-blank-at-eof
+*.patch -text whitespace=-trailing-space,-space-before-tab,-blank-at-eof
+
+*.zip binary
+*.apk binary
+*.so binary
+*.a binary
+*.o binary
+*.elf binary
+*.bin binary
